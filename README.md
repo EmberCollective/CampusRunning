@@ -4,6 +4,7 @@
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
     <img alt="Python 3.13+" src="https://img.shields.io/badge/Python-3.13%2B-3776AB?logo=python&logoColor=white">
     <a href="https://github.com/YuShenLiu06/CampusRunning"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen"></a>
+    <a href="https://github.com/EmberCollective/CampusRunning/releases"><img alt="GitHub release downloads" src="https://img.shields.io/github/downloads/EmberCollective/CampusRunning/total?label=downloads"></a>
   </p>
 </div>
 
